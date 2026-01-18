@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Shehab Alfazzani</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* --- CSS Variables & Reset --- */
+        :root {
+            --primary: #2563eb;       /* Modern Blue */
+            --secondary: #1e293b;     /* Dark Slate */
+            --bg-color: #f8fafc;      /* Light Gray */
+            --card-bg: #ffffff;
+            --text-main: #334155;
+            --text-light: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        /* --- Layout Container --- */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 300px 1fr; /* Sidebar | Main Content */
+        }
+
+        /* --- Sidebar (Left) --- */
+        .sidebar {
+            background: var(--secondary);
+            color: white;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255,255,255,0.1);
+            margin-bottom: 1.5rem;
+            background-color: #ddd; /* Placeholder color */
+        }
+
+        .name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .title {
+            font-size: 0.95rem;
+            color: #94a3b8; /* Lighter text */
+            margin-bottom: 2rem;
+            font-weight: 400;
+        }
+
+        .contact-info {
+            width: 100%;
+            text-align: left;
+            margin-top: auto;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+
+        .contact-item i {
+            margin-right: 12px;
+            width: 20px;
+            text-align: center;
+            color: var(--primary);
+        }
+
+        .social-links {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--primary);
+        }
+
+        /* --- Main Content (Right) --- */
+        .main-content {
+            padding: 3rem;
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--secondary);
+            margin-bottom: 0.25rem;
+        }
+
+        .sub-text {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .date {
+            color: var(--text-light);
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+
+        /* --- Skills Tags --- */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #eff6ff;
+            color: var(--primary);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* --- Publication Link --- */
+        .publication-link {
+            text-decoration: none;
+            color: var(--text-main);
+            display: block;
+            background: #f1f5f9;
+            padding: 1rem;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+        
+        .publication-link:hover {
+            transform: translateX(5px);
+            background: #e2e8f0;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                padding: 2rem;
+            }
+            .main-content {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <img src="https://via.placeholder.com/150" alt="Shehab Alfazzani" class="profile-img">
+            
+            <h1 class="name">Shehab Alfazzani</h1>
+            <p class="title">Computer Science Student & Researcher</p>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i> Cairo, Egypt
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-graduation-cap"></i> University of the People
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-code"></i> Full Stack Interest
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/shehabalfazzani/"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="mailto:your-email@example.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <section>
+                <h2>About Me</h2>
+                <p>
+                    I am a Computer Science student at the University of the People with a unique background blending technology and business administration. 
+                    Previously holding a Bachelor of Commerce from Cairo University, I pivoted to tech to pursue my passion for software development and Artificial Intelligence.
+                </p>
+                <p>
+                    My academic journey has led me to explore <strong>Backend Development (Node.js)</strong> and <strong>Computer Vision</strong>. I am also an published researcher, having co-authored papers on sustainable energy technologies.
+                </p>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                
+                <div class="edu-item">
+                    <h3>University of the People</h3>
+                    <span class="sub-text">B.S. in Computer Science</span>
+                    <span class="date">Present (Final Year)</span>
+                </div>
+                <br>
+                <div class="edu-item">
+                    <h3>Cairo University</h3>
+                    <span class="sub-text">Bachelor of Commerce, Business Administration</span>
+                </div>
+            </section>
+
+            <section>
+                <h2>Publications</h2>
+                <a href="https://link.springer.com/article/10.1007/s10668-024-04892-z" class="publication-link" target="_blank">
+                    <i class="fas fa-book-open" style="color:var(--primary); margin-right:8px;"></i>
+                    <strong>Green hydrogen as a source of renewable energy</strong>
+                    <br>
+                    <span style="font-size:0.85rem; color:#64748b; margin-top:5px; display:block;">
+                        Co-authored • Published in Environment, Development and Sustainability (2024)
+                    </span>
+                </a>
+            </section>
+
+            <section>
+                <h2>Technical Skills</h2>
+                <div class="skills-grid">
+                    <span class="skill-tag">JavaScript (ES6+)</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Computer Vision (AI)</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">Research & Analysis</span>
+                    <span class="skill-tag">Business Admin</span>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
